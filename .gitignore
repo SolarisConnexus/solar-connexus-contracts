@@ -1,0 +1,24 @@
+# Scarb build artifacts
+target/
+
+# Starknet Foundry
+.snfoundry_cache/
+snfoundry_trace/
+coverage/
+profile/
+
+# Starkli account credentials
+owner
+owner_signer
+*.pem
+*.keystore
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
